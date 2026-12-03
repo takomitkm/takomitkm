@@ -1,7 +1,7 @@
 # TaKoMi
 [FPGAChina](http://fpgachina.cn/) 2026 Loser (failed at the first hurdle with [Our Team](https://github.com/WCIS-Team/)),  [AI slop factory](https://github.com/takomitkm#warning), notification spammer, professional apologizer and thanker.
 ## Hi! I'm takomi (aka TKM)/八爪咪/たこみ. ✨IC专业双非大三绝赞逃课中
-# AFK for a while cuz the death of my devs stop my works.
+
 ```
 Every repo I own remains my responsibility until archived.
 ```
