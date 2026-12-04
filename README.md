@@ -96,10 +96,10 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 <!-- lang-repo-details:end -->
 
 ### Contact me
-[![@Email](https://img.shields.io/badge/Email-Outlook-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:takomitkm@gmail.com)
-[![Blog](https://img.shields.io/badge/Website-GitHubPages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://takomitkm.github.io/)
+[![Email](https://img.shields.io/badge/Email-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:takomitkm@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-GitHubPages-222222?style=flat-square&logo=github&logoColor=white)](https://takomitkm.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/675978454)
-[![QQ Group](https://img.shields.io/badge/QQ群-无-6A5ACD?style=flat-square&logo=qq&logoColor=white)](https://qm.qq.com/q/)
+[![QQ Group](https://img.shields.io/badge/QQ群-173594723-6A5ACD?style=flat-square&logo=qq&logoColor=white)](https://qm.qq.com/q/)
 [![X](https://img.shields.io/badge/X-@takomitkm-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/takomitkm)
 
 ### Verification
