@@ -51,9 +51,9 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 | [takomitkm/pdd-dailycheck](https://github.com/takomitkm/pdd-dailycheck) | 126 | 126 | 1,046,611 | 0.57% | 7.67% | Python 63.06%, Shell 36.94% |
 | [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 18 | 18 | 4,296,980 | 2.35% | 4.50% | JavaScript 100.00% |
 | [takomitkm/loomos](https://github.com/takomitkm/loomos) | 87 | 87 | 862,884 | 0.47% | 4.37% | Rust 93.17%, Nix 3.35%, Python 2.88% |
-| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 1 | 1 | 27,291,976 | 14.92% | 1.59% | JavaScript 88.67%, TypeScript 8.66%, HTML 1.42% |
+| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 1 | 1 | 27,270,404 | 14.91% | 1.59% | JavaScript 88.66%, TypeScript 8.66%, HTML 1.42% |
 | [takomitkm/takomitkm.github.io](https://github.com/takomitkm/takomitkm.github.io) | 62 | 62 | 320,403 | 0.18% | 1.16% | JavaScript 53.61%, Stylus 26.45%, EJS 14.56% |
-| [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 1 | 1 | 12,038,808 | 6.58% | 0.70% | Python 72.05%, JavaScript 27.32%, Shell 0.34% |
+| [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 1 | 1 | 12,070,445 | 6.60% | 0.70% | Python 72.12%, JavaScript 27.25%, Shell 0.34% |
 | [WCIS-Team/WCIS-FPAI-wiki](https://github.com/WCIS-Team/WCIS-FPAI-wiki) | 30 | 30 | 362,627 | 0.20% | 0.63% | Python 41.32%, HTML 39.18%, Shell 18.08% |
 | [takomitkm/astro-theme-mustom](https://github.com/takomitkm/astro-theme-mustom) | 25 | 25 | 428,386 | 0.23% | 0.62% | Astro 51.04%, TypeScript 40.71%, SCSS 5.60% |
 | [WCIS-Team/fmql30tai-sdi-npu-face-recognition](https://github.com/WCIS-Team/fmql30tai-sdi-npu-face-recognition) | 3 | 3 | 3,112,290 | 1.70% | 0.54% | Python 55.03%, C++ 18.27%, Verilog 16.42% |
@@ -90,7 +90,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 | [WCIS-Team/.github](https://github.com/WCIS-Team/.github) | 6 | 6 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/HA4FPAI](https://github.com/WCIS-Team/HA4FPAI) | 3 | 3 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/WCIS-FPAI-repos](https://github.com/WCIS-Team/WCIS-FPAI-repos) | 59 | 59 | 0 | 0.00% | 0.00% | — |
-| **Total** | **1,094** | — | **182,934,761** | **100.00%** | **100.00%** | — |
+| **Total** | **1,094** | — | **182,944,826** | **100.00%** | **100.00%** | — |
 
 - Scope: my public non-fork repos, plus public repos where the GitHub Contributors API confirms I'm a contributor; PRs, issues or reviews alone don't qualify an external repo.
 - Commit counts and weights come from the [GitHub Contributors API](https://docs.github.com/en/rest/repos/repos#list-repository-contributors); own repos where it finds no record show 0 commits and get weight 1.
