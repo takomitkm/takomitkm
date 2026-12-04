@@ -105,7 +105,7 @@ for (const node of own.user.repositories.nodes) {
 const PR_QUERY = `query ($login: String!, $after: String) {
   user(login: $login) {
     pullRequests(first: 100, after: $after, states: [OPEN, CLOSED, MERGED]) {
-      nodes { repository { id name nameWithOwner isPrivate stargazerCount owner { login } } isMerged }
+      nodes { repository { id name nameWithOwner isPrivate stargazerCount owner { login } } state }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -124,7 +124,7 @@ do {
     addRepo(repo);
     if (repo.owner?.login?.toLowerCase() === login.toLowerCase()) continue;
     externalPRs += 1;
-    if (pr.isMerged) externalPRsMerged += 1;
+    if (pr.state === "MERGED") externalPRsMerged += 1;
   }
   if (!connection.pageInfo.hasNextPage) break;
   const nextCursor = connection.pageInfo.endCursor;
