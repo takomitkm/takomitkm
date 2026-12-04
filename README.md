@@ -101,6 +101,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 [![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/675978454)
 [![QQ Group](https://img.shields.io/badge/QQ群-173594723-6A5ACD?style=flat-square&logo=qq&logoColor=white)](https://qm.qq.com/q/)
 [![X](https://img.shields.io/badge/X-@takomitkm-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/takomitkm)
+[![Telegram](https://img.shields.io/badge/Telegram-takomitkm-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/takomitkm)
 
 ### Verification
 
