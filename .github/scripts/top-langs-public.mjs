@@ -105,11 +105,16 @@ for (const node of own.user.repositories.nodes) {
 const PR_QUERY = `query ($login: String!, $after: String) {
   user(login: $login) {
     pullRequests(first: 100, after: $after, states: [OPEN, CLOSED, MERGED]) {
-      nodes { repository { id name nameWithOwner isPrivate stargazerCount } }
+      nodes { repository { id name nameWithOwner isPrivate stargazerCount owner { login } } isMerged }
       pageInfo { hasNextPage endCursor }
     }
   }
 }`;
+// Stats card counts PRs only in repositories the account does NOT own:
+// user.pullRequests.totalCount mixes in PRs authored inside one's own
+// (often forked) repositories, which is not external contribution.
+let externalPRs = 0;
+let externalPRsMerged = 0;
 let prCursor = null;
 do {
   const connection = (await gql(PR_QUERY, { login, after: prCursor })).user.pullRequests;
@@ -117,6 +122,9 @@ do {
     const repo = pr?.repository;
     if (!repo?.id || repo.isPrivate) continue;
     addRepo(repo);
+    if (repo.owner?.login?.toLowerCase() === login.toLowerCase()) continue;
+    externalPRs += 1;
+    if (pr.isMerged) externalPRsMerged += 1;
   }
   if (!connection.pageInfo.hasNextPage) break;
   const nextCursor = connection.pageInfo.endCursor;
@@ -364,8 +372,10 @@ const searchCommitCount = async (user) => {
 };
 
 const totalCommits = await searchCommitCount(login);
-const totalPRs = su.pullRequests.totalCount;
-const totalPRsMerged = su.mergedPullRequests.totalCount;
+// PRs counted only in repositories owned by other accounts: PRs inside one's
+// own (incl. forked) repositories are not external contribution.
+const totalPRs = externalPRs;
+const totalPRsMerged = externalPRsMerged;
 const totalIssues = su.openIssues.totalCount + su.closedIssues.totalCount;
 const totalReviews = su.reviews.totalPullRequestReviewContributions;
 const { calculateRank } = await import(toUrl("build/calculateRank.js"));
@@ -421,7 +431,14 @@ console.log(
     `${publicRepos} public repos (${bytesRaw} raw bytes, unweighted)`,
 );
 
-const statsSvg = renderStatsCard(
+// Relabel PR rows to "External PRs": this card counts only PRs in
+// repositories owned by other accounts (see externalPRs above).
+// Post-process the rendered SVG because the core renderer has no per-item label override.
+const relabelPRs = (svg) => svg
+  .replace(/>Total PRs Merged:</text>/g, ">External PRs Merged:</text>")
+  .replace(/>Merged PRs Percentage:</text>/g, ">External Merged %</text>")
+  .replace(/>Total PRs:</text>/g, ">External PRs:</text>");
+const statsSvg = relabelPRs(renderStatsCard(
   statsData,
   {
     ...pickColorParams({ theme: "buefy" }),
