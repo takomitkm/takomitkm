@@ -138,7 +138,7 @@ A Draft PR becoming Ready for review is my indication that I've completed the ne
 ----
 ### My licensing preferences
 
-- **End-user products:** [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) / [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
+- **End-user products / SaaS services and network services:** [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) / [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
 - **Middleware and foundational components:** [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) / [LGPL-3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html) / [MPL-2.0](https://www.mozilla.org/en-US/MPL/2.0/).
 - **Scripts and small AIGC projects:** [0BSD](https://opensource.org/license/0bsd).
 - **Visual designs and creative assets:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
