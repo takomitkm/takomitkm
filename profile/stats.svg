@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">tkm&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 831, Total PRs: 112, Total PRs Merged: 49, Merged PRs Percentage: 43.75, Total PRs Reviewed: 0, Total Issues: 38, Total Discussions Started: 13, Total Discussions Answered: 0, Contributed to (last year): 48, Contributed to (all time): 53</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 831, Total PRs: 88, Total PRs Merged: 35, Merged PRs Percentage: 39.77, Total PRs Reviewed: 0, Total Issues: 38, Total Discussions Started: 13, Total Discussions Answered: 0, Contributed to (last year): 48, Contributed to (all time): 53</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 158.0907102291888;
+        stroke-dashoffset: 163.34105531074258;
       }
     }
   
@@ -193,13 +193,13 @@
       <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
     </svg>
   
-      <text class="stat  bold" x="25" y="12.5">Total PRs:</text>
+      <text class="stat  bold" x="25" y="12.5">External PRs:</text>
       <text
         class="stat  bold"
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >112</text>
+      >88</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -208,13 +208,13 @@
       <path fill-rule="evenodd" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z" />
     </svg>
   
-      <text class="stat  bold" x="25" y="12.5">Total PRs Merged:</text>
+      <text class="stat  bold" x="25" y="12.5">External PRs Merged:</text>
       <text
         class="stat  bold"
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >49</text>
+      >35</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -223,13 +223,13 @@
       <path fill-rule="evenodd" d="M13.442 2.558a.625.625 0 0 1 0 .884l-10 10a.625.625 0 1 1-.884-.884l10-10a.625.625 0 0 1 .884 0zM4.5 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm7 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" />
     </svg>
   
-      <text class="stat  bold" x="25" y="12.5">Merged PRs Percentage:</text>
+      <text class="stat  bold" x="25" y="12.5">External Merged %</text>
       <text
         class="stat  bold"
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >43.75 %</text>
+      >39.77 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
