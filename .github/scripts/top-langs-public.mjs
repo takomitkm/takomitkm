@@ -435,9 +435,9 @@ console.log(
 // repositories owned by other accounts (see externalPRs above).
 // Post-process the rendered SVG because the core renderer has no per-item label override.
 const relabelPRs = (svg) => svg
-  .replace(/>Total PRs Merged:</text>/g, ">External PRs Merged:</text>")
-  .replace(/>Merged PRs Percentage:</text>/g, ">External Merged %</text>")
-  .replace(/>Total PRs:</text>/g, ">External PRs:</text>");
+  .replace(/>Total PRs Merged:<\/text>/g, ">External PRs Merged:</text>")
+  .replace(/>Merged PRs Percentage:<\/text>/g, ">External Merged %</text>")
+  .replace(/>Total PRs:<\/text>/g, ">External PRs:</text>");
 const statsSvg = relabelPRs(renderStatsCard(
   statsData,
   {
@@ -454,7 +454,7 @@ const statsSvg = relabelPRs(renderStatsCard(
     ],
   },
   login,
-);
+));
 writeFileSync(statsOut, statsSvg);
 console.log(
   `wrote ${statsOut}: stars=${totalStars} commits=${totalCommits} prs=${totalPRs} ` +
