@@ -35,13 +35,13 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 
 | Repository | My commits | Weight | Language bytes | Unweighted share | Weighted share | Top 3 languages |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| [takomitkm/CapsWriter-TKM](https://github.com/takomitkm/CapsWriter-TKM) | 64 | 64 | 5,526,644 | 3.02% | 20.59% | Python 94.06%, Java 4.40%, Jupyter Notebook 1.53% |
-| [takomitkm/trustyourharness](https://github.com/takomitkm/trustyourharness) | 172 | 172 | 1,406,047 | 0.77% | 14.08% | Rust 45.16%, TypeScript 33.87%, JavaScript 19.61% |
-| [takomitkm/leveldb](https://github.com/takomitkm/leveldb) | 162 | 162 | 1,119,480 | 0.61% | 10.56% | C++ 89.17%, Python 6.07%, C 2.65% |
-| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 | 7 | 25,763,330 | 14.09% | 10.50% | Go 96.85%, JavaScript 2.28%, Python 0.44% |
-| [takomitkm/magpie](https://github.com/takomitkm/magpie) | 3 | 3 | 59,167,514 | 32.35% | 10.33% | Go 67.96%, JavaScript 30.70%, CSS 1.20% |
-| [takomitkm/plugins](https://github.com/takomitkm/plugins) | 6 | 6 | 25,596,929 | 14.00% | 8.94% | JavaScript 88.16%, TypeScript 9.17%, HTML 1.38% |
-| [takomitkm/pdd-dailycheck](https://github.com/takomitkm/pdd-dailycheck) | 126 | 126 | 1,046,611 | 0.57% | 7.68% | Python 63.06%, Shell 36.94% |
+| [takomitkm/CapsWriter-TKM](https://github.com/takomitkm/CapsWriter-TKM) | 64 | 64 | 5,526,644 | 3.02% | 20.58% | Python 94.06%, Java 4.40%, Jupyter Notebook 1.53% |
+| [takomitkm/trustyourharness](https://github.com/takomitkm/trustyourharness) | 172 | 172 | 1,406,047 | 0.77% | 14.07% | Rust 45.16%, TypeScript 33.87%, JavaScript 19.61% |
+| [takomitkm/leveldb](https://github.com/takomitkm/leveldb) | 162 | 162 | 1,119,480 | 0.61% | 10.55% | C++ 89.17%, Python 6.07%, C 2.65% |
+| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 | 7 | 25,799,683 | 14.10% | 10.51% | Go 96.86%, JavaScript 2.28%, Python 0.44% |
+| [takomitkm/magpie](https://github.com/takomitkm/magpie) | 3 | 3 | 59,167,514 | 32.34% | 10.33% | Go 67.96%, JavaScript 30.70%, CSS 1.20% |
+| [takomitkm/plugins](https://github.com/takomitkm/plugins) | 6 | 6 | 25,596,929 | 13.99% | 8.94% | JavaScript 88.16%, TypeScript 9.17%, HTML 1.38% |
+| [takomitkm/pdd-dailycheck](https://github.com/takomitkm/pdd-dailycheck) | 126 | 126 | 1,046,611 | 0.57% | 7.67% | Python 63.06%, Shell 36.94% |
 | [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 18 | 18 | 4,296,980 | 2.35% | 4.50% | JavaScript 100.00% |
 | [takomitkm/loomos](https://github.com/takomitkm/loomos) | 87 | 87 | 862,884 | 0.47% | 4.37% | Rust 93.17%, Nix 3.35%, Python 2.88% |
 | [magpie-community/plugins](https://github.com/magpie-community/plugins) | 1 | 1 | 27,291,976 | 14.92% | 1.59% | JavaScript 88.67%, TypeScript 8.66%, HTML 1.42% |
@@ -83,7 +83,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 | [WCIS-Team/.github](https://github.com/WCIS-Team/.github) | 6 | 6 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/HA4FPAI](https://github.com/WCIS-Team/HA4FPAI) | 3 | 3 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/WCIS-FPAI-repos](https://github.com/WCIS-Team/WCIS-FPAI-repos) | 59 | 59 | 0 | 0.00% | 0.00% | — |
-| **Total** | **1,094** | — | **182,898,408** | **100.00%** | **100.00%** | — |
+| **Total** | **1,094** | — | **182,934,761** | **100.00%** | **100.00%** | — |
 
 - Scope: my public non-fork repos, plus public repos where the GitHub Contributors API confirms I'm a contributor; PRs, issues or reviews alone don't qualify an external repo.
 - Commit counts and weights come from the [GitHub Contributors API](https://docs.github.com/en/rest/repos/repos#list-repository-contributors); own repos where it finds no record show 0 commits and get weight 1.
