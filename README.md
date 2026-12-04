@@ -96,7 +96,9 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 <!-- lang-repo-details:end -->
 
 ### Contact me
-[![Email](https://img.shields.io/badge/Email-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:takomitkm@gmail.com)
+<a href="mailto:takomitkm@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg" height="18" alt="Gmail" /> </a> &nbsp;&nbsp;
+<a href="mailto:takomitkm@outlook.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_Icon_(2025%E2%80%93present).svg" height="18" alt="Outlook" /> </a>
+
 [![Blog](https://img.shields.io/badge/Blog-GitHubPages-222222?style=flat-square&logo=github&logoColor=white)](https://takomitkm.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/675978454)
 [![QQ Group](https://img.shields.io/badge/QQ群-173594723-6A5ACD?style=flat-square&logo=qq&logoColor=white)](https://qm.qq.com/q/)
