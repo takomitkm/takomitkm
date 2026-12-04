@@ -104,7 +104,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 
 ### Contact me
 <a href="mailto:takomitkm@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg" height="18" alt="Gmail" /> </a> &nbsp;&nbsp;
-<a href="mailto:takomitkm@outlook.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_Icon_(2025%E2%80%93present).svg" height="18" alt="Outlook" /> </a>
+<a href="mailto:takomitkm@outlook.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_Icon_(2025%E2%80%93present).svg" height="18" alt="Outlook" /> </a>  &nbsp;&nbsp; <a href="https://t.me/takomitkm"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Telegram_logo.svg" height="18" alt="Telegram" /> </a>
 
 [![Blog](https://img.shields.io/badge/Blog-GitHubPages-222222?style=flat-square&logo=github&logoColor=white)](https://takomitkm.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/675978454)
