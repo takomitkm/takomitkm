@@ -13,7 +13,7 @@ Every repo I own remains my responsibility until archived.
 ![Ubuntu 20.04](https://img.shields.io/badge/Ubuntu-20.04-e95420?style=flat-square&logo=Ubuntu)
 ![](https://img.shields.io/badge/Android-10-34a853?style=flat-square&logo=Android)
 ![](https://img.shields.io/badge/Android-13-34a853?style=flat-square&logo=Android)
-![](https://img.shields.io/badge/Android-15-34a853?style=flat-square&logo=Android)
+![](https://img.shields.io/badge/Android-7-34a853?style=flat-square&logo=Android)
 
 ### GitHub Stats
 
@@ -96,13 +96,15 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 <!-- lang-repo-details:end -->
 
 ### Contact me
+[![@Email](https://img.shields.io/badge/Email-Outlook-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:takomitkm@gmail.com)
+[![Blog](https://img.shields.io/badge/Website-GitHubPages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://takomitkm.github.io/)
+[![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/675978454)
+[![QQ Group](https://img.shields.io/badge/QQ群-无-6A5ACD?style=flat-square&logo=qq&logoColor=white)](https://qm.qq.com/q/)
+[![X](https://img.shields.io/badge/X-@takomitkm-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/takomitkm)
 
-[![Email](https://img.shields.io/badge/Email-outlook-blue?style=flat-square)](mailto:takomitkm@gmail.com)
-[![Blog](https://img.shields.io/badge/Website-GitHubPages-brightgreen?style=flat-square)](https://takomitkm.github.io/)
-[![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-ff69b4?style=flat-square)](https://space.bilibili.com/675978454)
-[![QQ Group](https://img.shields.io/badge/QQ群-无-purple?style=flat-square)](https://qm.qq.com/q/)
-https://x.com/takomitkm
+### Verification
 
+A name is usually enough for me. Formal identity verification often feels like more hassle than it's worth. I care more about what gets done. Does it really matter whether I did it or someone else did? But I do care that users can verify what they're downloading.
 
 ### Tips
 
