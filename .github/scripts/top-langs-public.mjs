@@ -451,6 +451,10 @@ const statsSvg = relabelStats(renderStatsCard(
     ...pickColorParams({ theme: "buefy" }),
     show_icons: true,
     include_all_commits: true,
+    // Match the width of the GitHub Roast card directly below in README.md
+    // (rendered at width=440). Without this the stats card sizes to its longest
+    // label (~467) and the two cards' left/right edges don't line up.
+    card_width: 440,
     show: [
       "reviews",
       "discussions_started",
