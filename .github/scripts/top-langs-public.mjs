@@ -433,12 +433,19 @@ console.log(
 
 // Relabel PR rows to "External PRs": this card counts only PRs in
 // repositories owned by other accounts (see externalPRs above).
+// Relabel the two Contributed rows: "(last year)" comes from
+// repositoriesContributedTo (a full-history field, no time window) and holds
+// only repos the account does not own; "(all time)" comes from the yearly
+// contribution scan and adds the account's own forks. The time-based wording
+// is misleading, so state the real difference: external vs incl. own forks.
 // Post-process the rendered SVG because the core renderer has no per-item label override.
-const relabelPRs = (svg) => svg
+const relabelStats = (svg) => svg
   .replace(/>Total PRs Merged:<\/text>/g, ">External PRs Merged:</text>")
   .replace(/>Merged PRs Percentage:<\/text>/g, ">External Merged %</text>")
-  .replace(/>Total PRs:<\/text>/g, ">External PRs:</text>");
-const statsSvg = relabelPRs(renderStatsCard(
+  .replace(/>Total PRs:<\/text>/g, ">External PRs:</text>")
+  .replace(/>Contributed to \(last year\):<\/text>/g, ">Contributed (external):</text>")
+  .replace(/>Contributed to \(all time\):<\/text>/g, ">Contributed (+ your forks):</text>");
+const statsSvg = relabelStats(renderStatsCard(
   statsData,
   {
     ...pickColorParams({ theme: "buefy" }),
