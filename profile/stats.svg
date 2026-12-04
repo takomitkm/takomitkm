@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">tkm&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 831, Total PRs: 88, Total PRs Merged: 35, Merged PRs Percentage: 39.77, Total PRs Reviewed: 0, Total Issues: 38, Total Discussions Started: 13, Total Discussions Answered: 0, Contributed to (last year): 48, Contributed to (all time): 53</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 832, Total PRs: 88, Total PRs Merged: 35, Merged PRs Percentage: 39.77, Total PRs Reviewed: 0, Total Issues: 38, Total Discussions Started: 13, Total Discussions Answered: 0, Contributed to (last year): 48, Contributed to (all time): 53</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 163.34105531074258;
+        stroke-dashoffset: 162.4520749123742;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >831</text>
+      >832</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -298,7 +298,7 @@
       <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
     </svg>
   
-      <text class="stat  bold" x="25" y="12.5">Contributed to (last year):</text>
+      <text class="stat  bold" x="25" y="12.5">Contributed (external):</text>
       <text
         class="stat  bold"
         x="224.01"
@@ -313,7 +313,7 @@
       <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
     </svg>
   
-      <text class="stat  bold" x="25" y="12.5">Contributed to (all time):</text>
+      <text class="stat  bold" x="25" y="12.5">Contributed (+ your forks):</text>
       <text
         class="stat  bold"
         x="224.01"
