@@ -96,10 +96,12 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 
 ### Contact me
 
-[![Email](https://img.shields.io/badge/Email-outlook-blue?style=flat-square)](mailto:takomitkm@outlook.com)
+[![Email](https://img.shields.io/badge/Email-outlook-blue?style=flat-square)](mailto:takomitkm@gmail.com)
 [![Blog](https://img.shields.io/badge/Website-GitHubPages-brightgreen?style=flat-square)](https://takomitkm.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-ff69b4?style=flat-square)](https://space.bilibili.com/675978454)
 [![QQ Group](https://img.shields.io/badge/QQ群-无-purple?style=flat-square)](https://qm.qq.com/q/)
+https://x.com/takomitkm
+
 
 ### Tips
 
