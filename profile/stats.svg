@@ -1,15 +1,15 @@
 
       <svg
-        width="467"
+        width="440"
         height="345"
-        viewBox="0 0 467 345"
+        viewBox="0 0 440 345"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
         <title id="titleId">tkm&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 832, Total PRs: 88, Total PRs Merged: 35, Merged PRs Percentage: 39.77, Total PRs Reviewed: 0, Total Issues: 38, Total Discussions Started: 13, Total Discussions Answered: 0, Contributed to (last year): 48, Contributed to (all time): 53</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 832, Total PRs: 88, Total PRs Merged: 35, Merged PRs Percentage: 39.77, Total PRs Reviewed: 0, Total Issues: 39, Total Discussions Started: 13, Total Discussions Answered: 0, Contributed to (last year): 48, Contributed to (all time): 54</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 162.4520749123742;
+        stroke-dashoffset: 162.25237780085823;
       }
     }
   
@@ -117,7 +117,7 @@
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="466"
+          width="439"
           fill="#ffffff"
           stroke-opacity="1"
         />
@@ -144,7 +144,7 @@
         >
           
     <g data-testid="rank-circle"
-          transform="translate(390.5, 122.5)">
+          transform="translate(368.5, 122.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
         <circle class="rank-circle" cx="-10" cy="8" r="40" />
         <g class="rank-text">
@@ -259,7 +259,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >38</text>
+      >39</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
@@ -319,7 +319,7 @@
         x="224.01"
         y="12.5"
         data-testid="all_time_contribs"
-      >53</text>
+      >54</text>
     </g>
   </g>
     </svg>
