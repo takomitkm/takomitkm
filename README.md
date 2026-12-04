@@ -18,6 +18,13 @@ Every repo I own remains my responsibility until archived.
 ### GitHub Stats
 
 [![tkm's github stats](./profile/stats.svg)](https://github.com/stats-organization/github-stats-extended)
+<br>
+<a href="https://ghfind.com/u/takomitkm?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/takomitkm?variant=radar&theme=dark&lang=zh" />
+    <img src="https://ghfind.com/api/card/mini/takomitkm?variant=radar&theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
 
 ### Top langs
 
