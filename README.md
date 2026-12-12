@@ -13,6 +13,7 @@ Every repo I own remains my responsibility until archived.
 ![](https://img.shields.io/badge/Android-10-34a853?style=flat-square&logo=Android)
 ![](https://img.shields.io/badge/Android-13-34a853?style=flat-square&logo=Android)
 ![](https://img.shields.io/badge/Android-7-34a853?style=flat-square&logo=Android)
+![GitHub Actions](https://img.shields.io/badge/-GitHubActions-222222?style=flat-square&logo=github&logoColor=white)
 
 ### GitHub Stats
 
