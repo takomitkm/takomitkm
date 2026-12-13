@@ -38,49 +38,49 @@ Both cards cover the same 52 public repos (my public non-fork repos + public rep
 
 <!-- lang-repo-details:start -->
 <details>
-<summary>Repository details (52 public repos · 1,462 commits)</summary>
+<summary>Repository details (52 public repos · 1,464 commits)</summary>
 
 Sorted by weighted share. All numbers come from the same scan as the cards above.
 
 | Repository | My commits | Weight | Language bytes | Unweighted share | Weighted share | Top 3 languages |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| [takomitkm/CapsWriter-TKM](https://github.com/takomitkm/CapsWriter-TKM) | 70 | 70 | 5,602,992 | 2.89% | 16.59% | Python 94.14%, Java 4.34%, Jupyter Notebook 1.51% |
-| [takomitkm/trustyourharness](https://github.com/takomitkm/trustyourharness) | 235 | 235 | 1,528,667 | 0.79% | 15.20% | Rust 48.11%, TypeScript 31.18%, JavaScript 18.57% |
-| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 7 | 7 | 31,679,759 | 16.32% | 9.38% | JavaScript 88.77%, TypeScript 8.31%, CSS 1.47% |
-| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 | 7 | 27,652,403 | 14.24% | 8.19% | Go 96.62%, JavaScript 2.35%, Python 0.54% |
-| [takomitkm/leveldb](https://github.com/takomitkm/leveldb) | 171 | 171 | 1,120,538 | 0.58% | 8.11% | C++ 89.18%, Python 6.06%, C 2.64% |
-| [takomitkm/magpie](https://github.com/takomitkm/magpie) | 3 | 3 | 59,167,514 | 30.48% | 7.51% | Go 67.96%, JavaScript 30.70%, CSS 1.20% |
-| [takomitkm/plugins](https://github.com/takomitkm/plugins) | 6 | 6 | 25,596,929 | 13.19% | 6.50% | JavaScript 88.16%, TypeScript 9.17%, HTML 1.38% |
-| [takomitkm/pdd-dailycheck](https://github.com/takomitkm/pdd-dailycheck) | 130 | 130 | 1,175,938 | 0.61% | 6.47% | Python 67.13%, Shell 32.87% |
-| [takomitkm/PhlogoGnosis-archive](https://github.com/takomitkm/PhlogoGnosis-archive) | 191 | 191 | 674,704 | 0.35% | 5.45% | Go 100.00% |
-| [takomitkm/msvc-kit-rs](https://github.com/takomitkm/msvc-kit-rs) | 81 | 81 | 1,376,615 | 0.71% | 4.72% | Rust 91.35%, Python 6.46%, PowerShell 1.74% |
-| [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 18 | 18 | 4,383,386 | 2.26% | 3.34% | JavaScript 100.00% |
-| [takomitkm/loomos](https://github.com/takomitkm/loomos) | 87 | 87 | 862,884 | 0.44% | 3.18% | Rust 93.17%, Nix 3.35%, Python 2.88% |
-| [takomitkm/takomitkm.github.io](https://github.com/takomitkm/takomitkm.github.io) | 62 | 62 | 320,403 | 0.17% | 0.84% | JavaScript 53.61%, Stylus 26.45%, EJS 14.56% |
-| [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 1 | 1 | 12,695,011 | 6.54% | 0.54% | Python 73.15%, JavaScript 26.26%, Shell 0.32% |
-| [WCIS-Team/WCIS-FPAI-wiki](https://github.com/WCIS-Team/WCIS-FPAI-wiki) | 30 | 30 | 362,627 | 0.19% | 0.46% | Python 41.32%, HTML 39.18%, Shell 18.08% |
-| [takomitkm/astro-theme-mustom](https://github.com/takomitkm/astro-theme-mustom) | 25 | 25 | 428,386 | 0.22% | 0.45% | Astro 51.04%, TypeScript 40.71%, SCSS 5.60% |
-| [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 5 | 5 | 1,965,159 | 1.01% | 0.42% | Python 64.83%, TypeScript 14.27%, JavaScript 13.90% |
-| [WCIS-Team/fmql30tai-sdi-npu-face-recognition](https://github.com/WCIS-Team/fmql30tai-sdi-npu-face-recognition) | 3 | 3 | 3,112,290 | 1.60% | 0.40% | Python 55.03%, C++ 18.27%, Verilog 16.42% |
-| [WCIS-Team/ERNIE-4.5-0.3B-PT4icraft430tai](https://github.com/WCIS-Team/ERNIE-4.5-0.3B-PT4icraft430tai) | 19 | 19 | 490,974 | 0.25% | 0.39% | Python 98.77%, Shell 0.98%, Jinja 0.15% |
-| [WCIS-Team/tkmFPGA](https://github.com/WCIS-Team/tkmFPGA) | 5 | 5 | 1,311,089 | 0.68% | 0.28% | Verilog 40.99%, C++ 12.92%, Tcl 11.85% |
+| [takomitkm/CapsWriter-TKM](https://github.com/takomitkm/CapsWriter-TKM) | 70 | 70 | 5,602,992 | 2.88% | 16.13% | Python 94.14%, Java 4.34%, Jupyter Notebook 1.51% |
+| [takomitkm/trustyourharness](https://github.com/takomitkm/trustyourharness) | 235 | 235 | 1,528,667 | 0.79% | 14.78% | Rust 48.11%, TypeScript 31.18%, JavaScript 18.57% |
+| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 9 | 9 | 31,828,120 | 16.37% | 11.78% | JavaScript 88.77%, TypeScript 8.27%, CSS 1.49% |
+| [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 | 7 | 27,652,403 | 14.23% | 7.96% | Go 96.62%, JavaScript 2.35%, Python 0.54% |
+| [takomitkm/leveldb](https://github.com/takomitkm/leveldb) | 171 | 171 | 1,130,773 | 0.58% | 7.95% | C++ 89.28%, Python 6.01%, C 2.62% |
+| [takomitkm/magpie](https://github.com/takomitkm/magpie) | 3 | 3 | 59,167,514 | 30.44% | 7.30% | Go 67.96%, JavaScript 30.70%, CSS 1.20% |
+| [takomitkm/plugins](https://github.com/takomitkm/plugins) | 6 | 6 | 25,596,929 | 13.17% | 6.32% | JavaScript 88.16%, TypeScript 9.17%, HTML 1.38% |
+| [takomitkm/pdd-dailycheck](https://github.com/takomitkm/pdd-dailycheck) | 130 | 130 | 1,175,938 | 0.60% | 6.29% | Python 67.13%, Shell 32.87% |
+| [takomitkm/PhlogoGnosis-archive](https://github.com/takomitkm/PhlogoGnosis-archive) | 191 | 191 | 674,704 | 0.35% | 5.30% | Go 100.00% |
+| [takomitkm/msvc-kit-rs](https://github.com/takomitkm/msvc-kit-rs) | 81 | 81 | 1,376,615 | 0.71% | 4.59% | Rust 91.35%, Python 6.46%, PowerShell 1.74% |
+| [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 18 | 18 | 4,383,386 | 2.26% | 3.25% | JavaScript 100.00% |
+| [takomitkm/loomos](https://github.com/takomitkm/loomos) | 87 | 87 | 862,884 | 0.44% | 3.09% | Rust 93.17%, Nix 3.35%, Python 2.88% |
+| [takomitkm/takomitkm.github.io](https://github.com/takomitkm/takomitkm.github.io) | 62 | 62 | 320,403 | 0.16% | 0.82% | JavaScript 53.61%, Stylus 26.45%, EJS 14.56% |
+| [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 1 | 1 | 12,695,011 | 6.53% | 0.52% | Python 73.15%, JavaScript 26.26%, Shell 0.32% |
+| [WCIS-Team/WCIS-FPAI-wiki](https://github.com/WCIS-Team/WCIS-FPAI-wiki) | 30 | 30 | 362,627 | 0.19% | 0.45% | Python 41.32%, HTML 39.18%, Shell 18.08% |
+| [takomitkm/astro-theme-mustom](https://github.com/takomitkm/astro-theme-mustom) | 25 | 25 | 428,386 | 0.22% | 0.44% | Astro 51.04%, TypeScript 40.71%, SCSS 5.60% |
+| [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 5 | 5 | 1,965,159 | 1.01% | 0.40% | Python 64.83%, TypeScript 14.27%, JavaScript 13.90% |
+| [WCIS-Team/fmql30tai-sdi-npu-face-recognition](https://github.com/WCIS-Team/fmql30tai-sdi-npu-face-recognition) | 3 | 3 | 3,112,290 | 1.60% | 0.38% | Python 55.03%, C++ 18.27%, Verilog 16.42% |
+| [WCIS-Team/ERNIE-4.5-0.3B-PT4icraft430tai](https://github.com/WCIS-Team/ERNIE-4.5-0.3B-PT4icraft430tai) | 19 | 19 | 490,974 | 0.25% | 0.38% | Python 98.77%, Shell 0.98%, Jinja 0.15% |
+| [WCIS-Team/tkmFPGA](https://github.com/WCIS-Team/tkmFPGA) | 5 | 5 | 1,311,089 | 0.67% | 0.27% | Verilog 40.99%, C++ 12.92%, Tcl 11.85% |
 | [takomitkm/OutboundAll](https://github.com/takomitkm/OutboundAll) | 10 | 10 | 481,996 | 0.25% | 0.20% | Go 62.71%, PowerShell 26.49%, Shell 7.47% |
 | [Soren-ABT/dsh-knowledge](https://github.com/Soren-ABT/dsh-knowledge) | 2 | 2 | 2,267,957 | 1.17% | 0.19% | TypeScript 94.09%, JavaScript 5.91% |
 | [takomitkm/Instrumentality-of-nmud](https://github.com/takomitkm/Instrumentality-of-nmud) | 18 | 18 | 239,840 | 0.12% | 0.18% | Python 68.08%, PowerShell 15.97%, JavaScript 12.47% |
-| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 5 | 5 | 787,223 | 0.41% | 0.17% | C++ 56.07%, Python 30.78%, Objective-C++ 8.15% |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 5 | 5 | 787,223 | 0.40% | 0.16% | C++ 56.07%, Python 30.78%, Objective-C++ 8.15% |
 | [WCIS-Team/Qwen2_0.5B_zg3.36.1_axi_demo](https://github.com/WCIS-Team/Qwen2_0.5B_zg3.36.1_axi_demo) | 11 | 11 | 325,630 | 0.17% | 0.15% | Python 65.93%, C++ 32.64%, Shell 1.33% |
 | [amzxyz/librime-evo](https://github.com/amzxyz/librime-evo) | 1 | 1 | 2,700,792 | 1.39% | 0.11% | C++ 89.74%, C 8.10%, CMake 1.05% |
 | [takomitkm/dsh-genshin-launch](https://github.com/takomitkm/dsh-genshin-launch) | 16 | 16 | 163,229 | 0.08% | 0.11% | TypeScript 90.55%, JavaScript 4.04%, Less 3.68% |
 | [Gyl1219/magpie-providers-hub](https://github.com/Gyl1219/magpie-providers-hub) | 1 | 1 | 1,838,034 | 0.95% | 0.08% | JavaScript 99.61%, HTML 0.35%, Shell 0.04% |
 | [rime/librime](https://github.com/rime/librime) | 1 | 1 | 1,745,568 | 0.90% | 0.07% | C++ 84.50%, C 12.04%, CMake 1.72% |
-| [WCIS-Team/WCIS-FPAI](https://github.com/WCIS-Team/WCIS-FPAI) | 86 | 86 | 18,079 | 0.01% | 0.07% | Python 100.00% |
+| [WCIS-Team/WCIS-FPAI](https://github.com/WCIS-Team/WCIS-FPAI) | 86 | 86 | 18,079 | 0.01% | 0.06% | Python 100.00% |
 | [WCIS-Team/Qwen3-0.6B4icraft430tai](https://github.com/WCIS-Team/Qwen3-0.6B4icraft430tai) | 9 | 9 | 142,323 | 0.07% | 0.05% | Python 91.32%, PowerShell 5.20%, Jinja 2.93% |
+| [takomitkm/Squito](https://github.com/takomitkm/Squito) | 10 | 10 | 123,242 | 0.06% | 0.05% | Rust 82.11%, Python 13.50%, PowerShell 4.39% |
 | [xiahe173/MetroStart](https://github.com/xiahe173/MetroStart) | 2 | 2 | 478,211 | 0.25% | 0.04% | QML 71.79%, JavaScript 27.93%, CMake 0.16% |
 | [takomitkm/dsh-service-contract](https://github.com/takomitkm/dsh-service-contract) | 9 | 9 | 89,600 | 0.05% | 0.03% | Python 96.18%, JavaScript 3.82% |
 | [takomitkm/pylum-mcp](https://github.com/takomitkm/pylum-mcp) | 6 | 6 | 71,532 | 0.04% | 0.02% | Python 100.00% |
 | [hluica/dsh-enhanced-prompt](https://github.com/hluica/dsh-enhanced-prompt) | 3 | 3 | 114,759 | 0.06% | 0.01% | JavaScript 100.00% |
 | [takomitkm/StarRailCopilot-AccountSwitch](https://github.com/takomitkm/StarRailCopilot-AccountSwitch) | 7 | 7 | 43,508 | 0.02% | 0.01% | Python 100.00% |
-| [takomitkm/Squito](https://github.com/takomitkm/Squito) | 10 | 10 | 30,260 | 0.02% | 0.01% | Rust 70.56%, PowerShell 17.88%, Python 11.57% |
 | [joey-41/opencode-mclaw-auth](https://github.com/joey-41/opencode-mclaw-auth) | 2 | 2 | 149,349 | 0.08% | 0.01% | JavaScript 100.00% |
 | [rimeinn/rime-moran](https://github.com/rimeinn/rime-moran) | 1 | 1 | 293,378 | 0.15% | 0.01% | Lua 69.27%, Python 26.49%, Shell 1.82% |
 | [takomitkm/dsh-shortcuts-harmony](https://github.com/takomitkm/dsh-shortcuts-harmony) | 8 | 8 | 29,899 | 0.02% | 0.01% | JavaScript 100.00% |
@@ -96,7 +96,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 | [WCIS-Team/.github](https://github.com/WCIS-Team/.github) | 6 | 6 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/HA4FPAI](https://github.com/WCIS-Team/HA4FPAI) | 3 | 3 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/WCIS-FPAI-repos](https://github.com/WCIS-Team/WCIS-FPAI-repos) | 59 | 59 | 0 | 0.00% | 0.00% | — |
-| **Total** | **1,462** | — | **194,125,951** | **100.00%** | **100.00%** | — |
+| **Total** | **1,464** | — | **194,377,529** | **100.00%** | **100.00%** | — |
 
 - Scope: my public non-fork repos, plus public repos where the GitHub Contributors API confirms I'm a contributor; PRs, issues or reviews alone don't qualify an external repo.
 - Commit counts and weights come from the [GitHub Contributors API](https://docs.github.com/en/rest/repos/repos#list-repository-contributors); own repos where it finds no record show 0 commits and get weight 1.
