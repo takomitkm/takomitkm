@@ -5,6 +5,7 @@ IC专业双非大三苦逼求职中哪里能找到实习
 
 ```
 Every repo I own remains my responsibility until archived.
+Slow replies — often overthink what to say. Thx for understanding!
 ```
 
 ### Platforms
@@ -132,7 +133,7 @@ A name is usually enough for me. Formal identity verification often feels like m
 #### For developers
 - If you’re wondering why I’ve gone quiet, all I can tell you is I’ve burned through all my tokens.
 - If you're here because I forked your project without opening a PR, why not just fork my branch and carry on? Hehe 😝
-- Sorry for ai slop, u can regard as prototype. I send cuz I dont wanna my thought died. I will check them at least in a year I guess... Im an IC student learning OC, why im here I wonder...
+- Sorry for the AI slop — consider these prototypes. I post them cuz I don't want my thoughts to fade away. I'll revisit them in a year or so, I guess... An IC student learning OC. What am I even doing here?
 
 #### For PR reviewers
 
