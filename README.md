@@ -117,7 +117,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 ### Contact me
 
 </summary>
-实际上我几乎不用outlook，添加好友请注明来意
+Rarely on Outlook and QQ. Please leave a note with your friend request.
 </details>
 <a href="mailto:takomitkm@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg" height="18" alt="Gmail" /></a> &nbsp;&nbsp;
 <a href="mailto:takomitkm@outlook.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_Icon_(2025%E2%80%93present).svg" height="18" alt="Outlook" /></a> &nbsp;&nbsp;
