@@ -45,7 +45,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 | Repository | My commits | Weight | Language bytes | Unweighted share | Weighted share | Top 3 languages |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
 | [takomitkm/CapsWriter-TKM](https://github.com/takomitkm/CapsWriter-TKM) | 70 | 70 | 5,602,992 | 2.77% | 15.46% | Python 94.14%, Java 4.34%, Jupyter Notebook 1.51% |
-| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 11 | 11 | 33,650,650 | 16.62% | 14.59% | JavaScript 89.26%, TypeScript 7.82%, CSS 1.48% |
+| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 11 | 11 | 33,656,993 | 16.62% | 14.60% | JavaScript 89.26%, TypeScript 7.82%, CSS 1.48% |
 | [takomitkm/trustyourharness](https://github.com/takomitkm/trustyourharness) | 235 | 235 | 1,528,667 | 0.75% | 14.16% | Rust 48.11%, TypeScript 31.18%, JavaScript 18.57% |
 | [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 | 7 | 28,133,412 | 13.89% | 7.76% | Go 96.48%, JavaScript 2.48%, Python 0.53% |
 | [takomitkm/leveldb](https://github.com/takomitkm/leveldb) | 172 | 172 | 1,130,773 | 0.56% | 7.67% | C++ 89.28%, Python 6.01%, C 2.62% |
@@ -98,7 +98,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 | [WCIS-Team/.github](https://github.com/WCIS-Team/.github) | 6 | 6 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/HA4FPAI](https://github.com/WCIS-Team/HA4FPAI) | 3 | 3 | 0 | 0.00% | 0.00% | — |
 | [WCIS-Team/WCIS-FPAI-repos](https://github.com/WCIS-Team/WCIS-FPAI-repos) | 59 | 59 | 0 | 0.00% | 0.00% | — |
-| **Total** | **1,481** | — | **202,494,377** | **100.00%** | **100.00%** | — |
+| **Total** | **1,481** | — | **202,500,720** | **100.00%** | **100.00%** | — |
 
 - Scope: my public non-fork repos, plus public repos where the GitHub Contributors API confirms I'm a contributor; PRs, issues or reviews alone don't qualify an external repo.
 - Commit counts and weights come from the [GitHub Contributors API](https://docs.github.com/en/rest/repos/repos#list-repository-contributors); own repos where it finds no record show 0 commits and get weight 1.
