@@ -1,5 +1,5 @@
 # TaKoMi
-[AI slop factory](https://github.com/takomitkm#warning), notification spammer, professional apologizer and thanker.
+[AI slop factory](https://github.com/takomitkm#warning), [PR grinder](https://github.com/takomitkm#github-stats), [contribution farmer](https://github.com/takomitkm#top-langs), [notification spammer](https://github.com/takomitkm#for-pr-reviewers)
 ## Hi! I'm takomi (aka TKM)/八爪咪/たこみ/Такоми. ✨
 ## IC专业双非大三苦逼求职中哪里能找到实习不然没学分了
 
