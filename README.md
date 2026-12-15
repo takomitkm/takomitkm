@@ -2,6 +2,7 @@
 [AI slop factory](https://github.com/takomitkm#warning), [PR grinder](https://github.com/takomitkm#github-stats), [contribution farmer](https://github.com/takomitkm#top-langs), [notification spammer](https://github.com/takomitkm#for-pr-reviewers)
 ## Hi! I'm takomi (aka TKM)/八爪咪/たこみ/Такоми. ✨
 ## IC专业双非大三苦逼求职中哪里能找到实习不然没学分了
+## 忙于期末，暂停PR，完善完自己的repo后会安静一段时间
 
 ```
 Every repo I own remains my responsibility until archived.
