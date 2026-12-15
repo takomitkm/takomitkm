@@ -8,7 +8,12 @@ Every repo I own remains my responsibility until archived.
 Slow replies — often overthink what to say. Thx for understanding!
 ```
 
+<details>
+<summary>
+  
 ### GitHub Stats
+
+</summary>
 
 [![tkm's github stats](./profile/stats.svg)](https://github.com/stats-organization/github-stats-extended)
 <br>
@@ -18,8 +23,12 @@ Slow replies — often overthink what to say. Thx for understanding!
     <img src="https://ghfind.com/api/card/mini/takomitkm?variant=radar&theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
   </picture>
 </a>
-
+</details>
+<details>
+<summary>
+  
 ### Top langs
+</summary>
 
 | Weighted by commit counts | Unweighted (raw language bytes) |
 | :---: | :---: |
@@ -100,19 +109,24 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 
 </details>
 <!-- lang-repo-details:end -->
+</details>
 
+<details>
+<summary>
+  
 ### Contact me
-<a href="mailto:takomitkm@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg" height="18" alt="Gmail" /> </a> &nbsp;
-<a href="mailto:takomitkm@outlook.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_Icon_(2025%E2%80%93present).svg" height="18" alt="Outlook" /> </a>  &nbsp; <a href="https://t.me/takomitkm"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Telegram_logo.svg" height="18" alt="Telegram" /> </a>
+
+</summary>
+实际上我几乎不用outlook
+</details>
+<a href="mailto:takomitkm@gmail.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gmail_icon_(2020).svg" height="18" alt="Gmail" /></a> &nbsp;&nbsp;
+<a href="mailto:takomitkm@outlook.com"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Outlook_Icon_(2025%E2%80%93present).svg" height="18" alt="Outlook" /></a> &nbsp;&nbsp;
+<a href="https://t.me/takomitkm"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Telegram_logo.svg" height="18" alt="Telegram" /></a><br /><br />
 
 [![Blog](https://img.shields.io/badge/Blog-GitHubPages-222222?style=flat-square&logo=github&logoColor=white)](https://takomitkm.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-tkm八爪咪-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/675978454)
 [![QQ Group](https://img.shields.io/badge/QQ群-173594723-6A5ACD?style=flat-square&logo=qq&logoColor=white)](https://qm.qq.com/q/)
 [![X](https://img.shields.io/badge/X-@takomitkm-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/takomitkm)
-
-### Verification
-
-A name is usually enough for me. Formal identity verification often feels like more hassle than it's worth. I care more about what gets done. Does it really matter whether I did it or someone else did? But I do care that users can verify what they're downloading.
 
 ### Tips
 
@@ -141,12 +155,23 @@ In either case, the PR is **not ready for review**. Please do not spend time rev
 
 A Draft PR becoming Ready for review is my indication that I've completed the necessary checks and am ready for feedback.
 
+#### Verification
+
+A name is usually enough for me. Formal identity verification often feels like more hassle than it's worth. I care more about what gets done. Does it really matter whether I did it or someone else did? But I do care that users can verify what they're downloading.
+
 ##### IF u find me sending ai slop, i must forgot checking what i send, im sorry and hope u can @ me to update it.
 
 ----
-### My licensing preferences
+
+<details>
+<summary>
+  
+  #### My licensing preferences
+</summary>
 
 - **End-user products / SaaS services and network services:** [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) / [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
 - **Middleware and foundational components:** [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) / [LGPL-3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html) / [MPL-2.0](https://www.mozilla.org/en-US/MPL/2.0/).
 - **Scripts and small AIGC projects:** [0BSD](https://opensource.org/license/0bsd).
 - **Visual designs and creative assets:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+</details>
