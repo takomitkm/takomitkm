@@ -5,7 +5,6 @@
 
 ```
 Every repo I own remains my responsibility until archived.
-Slow replies — often overthink what to say. Thx for understanding!
 ```
 
 <details>
