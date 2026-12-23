@@ -116,6 +116,22 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 
 </details>
 <!-- lang-repo-details:end -->
+
+
+<details>
+<summary>Contributions outside GitHub (not included in the summary above)
+  </summary>
+  
+- [LibreOffice Writer: Prevent non-converging layout and runaway pagination caused by oversized as-character images in table cells](https://bugs.documentfoundation.org/show_bug.cgi?id=174827)
+- ~~[Mozilla: Cold font initialization IPC can block initial reflow on live pages](https://bugzilla.mozilla.org/show_bug.cgi?id=2104915#c2)~~
+- [Microsoft: Feature request — Windows Feedback Portal: MicrosoftWindowsTooltip window is orphaned when the owning app hides its window with SWP_HIDEWINDOW | SWP_NOACTIVATE](https://feedbackportal.microsoft.com/feedback/idea/a4acb128-4ff3-f111-bda1-7c1e52baf49b)
+- [Microsoft Q&A: Windows/NTFS directory-entry durability without flushing the volume root](https://learn.microsoft.com/en-us/answers/questions/6078290/windows-ntfs-what-supported-user-mode-api-can-dura)
+- [SQLite: Add missing parent-directory flushes to the Win32 VFS for journal creation and deletion](https://sqlite.org/bugs/forumpost/72c5e8631e733aea)
+- [Chromium: Repeated LevelDB recovery failures in IndexedDB on Linux/btrfs after a system crash](https://issues.chromium.org/issues/41328523)
+- [Chromium: DirectoryImpl::Flush() is a no-op on Windows — root cause identified and fixable](https://issues.chromium.org/issues/585794849)
+
+</details>
+
 </details>
 
 <details>
