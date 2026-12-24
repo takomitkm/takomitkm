@@ -138,6 +138,7 @@ Sorted by weighted share. All numbers come from the same scan as the cards above
 - [SQLite: Add missing parent-directory flushes to the Win32 VFS for journal creation and deletion](https://sqlite.org/bugs/forumpost/72c5e8631e733aea)
 - [Chromium: Repeated LevelDB recovery failures in IndexedDB on Linux/btrfs after a system crash](https://issues.chromium.org/issues/41328523)
 - [Chromium: DirectoryImpl::Flush() is a no-op on Windows — root cause identified and fixable](https://issues.chromium.org/issues/585794849)
+- [7-Zip: Investigated false-positive symlink extraction rejections](https://sourceforge.net/p/sevenzip/bugs/2436/)
 
 </details>
 
